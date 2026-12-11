@@ -33,3 +33,8 @@ Proxi1 kết nối iPhone của bạn tới server proxy bạn đã có. App kh�
 Cần hỗ trợ, gửi email tới **hello@hurah.us**.
 
 [Chính sách quyền riêng tư](./privacy/)
+
+---
+
+## Open data
+Built-in rule sets live in [`/rules`](https://github.com/hubertnguyen88/proxi1-site/tree/main/rules). GeoIP rules use the **IP to Country Lite** database, [IP Geolocation by DB-IP](https://db-ip.com), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

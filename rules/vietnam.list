@@ -1,0 +1,47 @@
+# Proxi1 rule set: Vietnam goes direct
+# Format: Surge/Shadowrocket rule list without policies. The rule using this list sets the action.
+# Updated: 2026-12-11
+GEOIP,VN
+DOMAIN-SUFFIX,vn
+DOMAIN-SUFFIX,zalo.me
+DOMAIN-SUFFIX,zaloapp.com
+DOMAIN-SUFFIX,zadn.vn
+DOMAIN-SUFFIX,zing.vn
+DOMAIN-SUFFIX,zingmp3.vn
+DOMAIN-SUFFIX,vnexpress.net
+DOMAIN-SUFFIX,vnecdn.net
+DOMAIN-SUFFIX,dantri.com.vn
+DOMAIN-SUFFIX,kenh14.vn
+DOMAIN-SUFFIX,24h.com.vn
+DOMAIN-SUFFIX,cafef.vn
+DOMAIN-SUFFIX,shopee.vn
+DOMAIN-SUFFIX,susercontent.com
+DOMAIN-SUFFIX,tiki.vn
+DOMAIN-SUFFIX,lazada.vn
+DOMAIN-SUFFIX,sendo.vn
+DOMAIN-SUFFIX,momo.vn
+DOMAIN-SUFFIX,zalopay.vn
+DOMAIN-SUFFIX,vnpay.vn
+DOMAIN-SUFFIX,grab.com
+DOMAIN-SUFFIX,be.com.vn
+DOMAIN-SUFFIX,xanhsm.com
+DOMAIN-SUFFIX,fptplay.vn
+DOMAIN-SUFFIX,fpt.com
+DOMAIN-SUFFIX,viettel.com.vn
+DOMAIN-SUFFIX,vnpt.vn
+DOMAIN-SUFFIX,mbbank.com.vn
+DOMAIN-SUFFIX,techcombank.com
+DOMAIN-SUFFIX,vietcombank.com.vn
+DOMAIN-SUFFIX,tpb.vn
+DOMAIN-SUFFIX,vib.com.vn
+DOMAIN-SUFFIX,acb.com.vn
+DOMAIN-SUFFIX,bidv.com.vn
+DOMAIN-SUFFIX,vietinbank.vn
+DOMAIN-SUFFIX,thegioididong.com
+DOMAIN-SUFFIX,dienmayxanh.com
+DOMAIN-SUFFIX,cellphones.com.vn
+DOMAIN-SUFFIX,baomoi.com
+DOMAIN-SUFFIX,vtv.vn
+DOMAIN-SUFFIX,vieon.vn
+DOMAIN-SUFFIX,tv360.vn
+DOMAIN-SUFFIX,nhaccuatui.com

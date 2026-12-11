@@ -1,0 +1,42 @@
+name: Update GeoIP database
+
+# DB-IP "IP to Country Lite" (CC BY 4.0, https://db-ip.com). Published on the 1st of each month.
+on:
+  schedule:
+    - cron: "17 6 3 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download
+        run: |
+          set -euo pipefail
+          mkdir -p geoip
+          for month in "$(date -u +%Y-%m)" "$(date -u -d '-1 month' +%Y-%m)"; do
+            url="https://download.db-ip.com/free/dbip-country-lite-${month}.mmdb.gz"
+            if curl -fsSL "$url" -o /tmp/country.mmdb.gz; then
+              gunzip -c /tmp/country.mmdb.gz > /tmp/country.mmdb
+              echo "Downloaded $url"
+              break
+            fi
+          done
+          test -s /tmp/country.mmdb
+          # Sanity check: MaxMind DB metadata marker near the end of the file.
+          tail -c 131072 /tmp/country.mmdb | grep -q "MaxMind.com"
+          size=$(stat -c %s /tmp/country.mmdb)
+          test "$size" -gt 1000000
+          mv /tmp/country.mmdb geoip/country.mmdb
+          ls -l geoip/country.mmdb
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add geoip/country.mmdb
+          git diff --cached --quiet || git commit -m "Update GeoIP database ($(date -u +%Y-%m))"
+          git push
