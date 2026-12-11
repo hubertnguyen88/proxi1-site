@@ -1,0 +1,8 @@
+# Proxi1 rule set: Claude
+# Format: Surge/Shadowrocket rule list without policies. The rule using this list sets the action.
+# Updated: 2026-12-11
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,clau.de

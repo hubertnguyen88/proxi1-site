@@ -1,0 +1,12 @@
+# Proxi1 rule set: ChatGPT
+# Format: Surge/Shadowrocket rule list without policies. The rule using this list sets the action.
+# Updated: 2026-12-11
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,sora.com
+DOMAIN-SUFFIX,chat.com
+DOMAIN,openaiapi-site.azureedge.net
+DOMAIN,openaicom.imgix.net
+DOMAIN,production-openaicom-storage.azureedge.net

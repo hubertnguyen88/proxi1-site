@@ -1,0 +1,9 @@
+# Proxi1 rule set: WhatsApp
+# Format: Surge/Shadowrocket rule list without policies. The rule using this list sets the action.
+# Updated: 2026-12-11
+DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-SUFFIX,whatsapp.net
+DOMAIN-SUFFIX,wa.me
+DOMAIN-SUFFIX,wl.co
+DOMAIN-SUFFIX,whatsapp.biz
+DOMAIN-SUFFIX,fbcdn.net

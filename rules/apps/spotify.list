@@ -1,0 +1,12 @@
+# Proxi1 rule set: Spotify
+# Format: Surge/Shadowrocket rule list without policies. The rule using this list sets the action.
+# Updated: 2026-12-11
+DOMAIN-SUFFIX,spotify.com
+DOMAIN-SUFFIX,scdn.co
+DOMAIN-SUFFIX,spotifycdn.com
+DOMAIN-SUFFIX,spotifycdn.net
+DOMAIN-SUFFIX,spoti.fi
+DOMAIN-SUFFIX,spotify.design
+DOMAIN-SUFFIX,pscdn.co
+DOMAIN-SUFFIX,spotilocal.com
+DOMAIN-KEYWORD,spotify

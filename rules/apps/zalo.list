@@ -1,0 +1,12 @@
+# Proxi1 rule set: Zalo
+# Format: Surge/Shadowrocket rule list without policies. The rule using this list sets the action.
+# Updated: 2026-12-11
+DOMAIN-SUFFIX,zalo.me
+DOMAIN-SUFFIX,zaloapp.com
+DOMAIN-SUFFIX,zalo.vn
+DOMAIN-SUFFIX,zadn.vn
+DOMAIN-SUFFIX,zdn.vn
+DOMAIN-SUFFIX,zingmp3.vn
+DOMAIN-SUFFIX,zingcdn.me
+DOMAIN-SUFFIX,zaloweb.me
+DOMAIN-SUFFIX,zalopay.vn
