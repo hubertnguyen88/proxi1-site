@@ -82,3 +82,9 @@ footer a { color: var(--muted); margin-right: 16px; }
   .grid { grid-template-columns: 1fr; }
   nav a { margin-left: 12px; }
 }
+@media (max-width: 480px) {
+  table.plans { font-size: 13px; }
+  table.plans th { font-size: 12px; }
+  table.plans th, table.plans td { padding: 10px 6px; }
+  table.plans td:first-child { overflow-wrap: anywhere; padding-left: 10px; }
+}
